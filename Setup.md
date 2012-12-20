@@ -13,6 +13,6 @@
 6. Run: `mongod --dbpath ~/.mongodb`
 
 ### Working with project
-When you work with project remember to have these things running:
-1. Rails server (required)
+When you work with project remember to have these things running:  
+1. Rails server (required)  
 2. MongoDB (optional, required for chat)
