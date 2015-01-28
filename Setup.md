@@ -1,5 +1,5 @@
-1. Clone repository `git clone git@github.com:szemek/we-can-do-it.git`
-2. Go to directory `cd we-can-do-it`
+1. Clone repository `git clone git@github.com:szemek/wecandoit.git`
+2. Go to directory `cd wecandoit`
 3. Install dependencies `bundle install`
 4. Set up database `rake db:migrate` or `rake db:schema:load`
 5. Set up MongoDB
